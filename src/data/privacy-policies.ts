@@ -36,6 +36,110 @@ export type AppPrivacyPolicy = {
 
 export const privacyPolicies: AppPrivacyPolicy[] = [
   {
+    slug: 'morrowa',
+    appName: 'Morrowa',
+    developerName: 'Nova Digital Labs',
+    companyWebsite: 'https://novadigital.my.id',
+    contactEmail: 'adminnovadigital@proton.me',
+    effectiveDate: '2026-12-17',
+    lastUpdated: '2026-12-17',
+    country: 'Indonesia',
+    platform: 'Android',
+    packageId: 'com.novadigitallabs.morrowa',
+    shortDescription:
+      'Morrowa is an offline rhythm companion for planning routines, checking in on progress, and reflecting on your day.',
+    dataCollectionSummary:
+      'Morrowa stores routine content and preferences locally on your device. The current release does not operate an account system, cloud sync, advertising SDK, analytics SDK, or developer-operated data server.',
+    features: {
+      localStorage: true,
+      ads: false,
+      analytics: false,
+      crashReporting: false,
+      inAppPurchases: false,
+      subscriptions: false,
+      notifications: true,
+      location: false,
+      camera: false,
+      mediaFiles: false,
+      accountSystem: false,
+      cloudSync: false
+    },
+    sections: [
+      {
+        title: '1. Scope and developer',
+        paragraphs: [
+          'This Privacy Policy applies to Morrowa ("the App") and explains how Nova Digital Labs handles information when you use the App.',
+          'Morrowa is designed as an offline routine companion. The core experience is intended to operate on your device without an account or developer-operated cloud storage.'
+        ]
+      },
+      {
+        title: '2. Information stored on your device',
+        paragraphs: [
+          'You may create routine names, descriptions, categories, schedules, targets, completion records, notes, reflections, mood entries, archive status, reminder settings, theme choices, accent choices, and language preferences.',
+          'This information is stored in the App\'s local application storage and is used to provide the features you request.'
+        ]
+      },
+      {
+        title: '3. Information sent to Nova Digital Labs',
+        paragraphs: [
+          'The current release does not automatically send your routines, reflections, mood entries, device contacts, location, advertising identifier, or browsing history to Nova Digital Labs.',
+          'If you contact support by email, Nova Digital Labs receives the information you choose to include in that message, such as your email address, name, message, and attachments.'
+        ]
+      },
+      {
+        title: '4. Notifications',
+        paragraphs: [
+          'If you enable a daily reminder, Morrowa schedules a local notification on your device. Notification permission is controlled by Android, and you can disable the reminder in the App or through Android settings.',
+          'The reminder does not transmit your routine data to Nova Digital Labs.'
+        ],
+        bullets: [
+          'Notifications are optional.',
+          'Notification scheduling is performed locally.',
+          'Morrowa does not use notifications for advertising or unsolicited messages.'
+        ]
+      },
+      {
+        title: '5. Backup and sharing',
+        paragraphs: [
+          'When you choose Export Backup, Morrowa creates a JSON backup locally. Android\'s file picker or share sheet may copy that file to a destination you select.',
+          'The selected destination or recipient processes the copy under its own terms and privacy policy. Nova Digital Labs does not receive or access an exported backup unless you voluntarily send it to us.'
+        ]
+      },
+      {
+        title: '6. Internet and third-party services',
+        paragraphs: [
+          'Morrowa is designed to work offline for routine creation, editing, completion, insights, reminders, backup, and restoration.',
+          'The App does not include advertising SDKs, analytics SDKs, crash-reporting services, account infrastructure, or cloud synchronization in the current release. Google Play and the Android operating system may process technical or security information under their own policies.'
+        ]
+      },
+      {
+        title: '7. Retention and deletion',
+        paragraphs: [
+          'Local data remains on your device until you delete it in the App, clear the App storage, or uninstall Morrowa. Exported backups and copies shared outside the App may remain with the destination you selected.',
+          'Because the current release has no developer-operated cloud database, Nova Digital Labs cannot remotely access, recover, modify, or delete your local routine data.'
+        ]
+      },
+      {
+        title: '8. Children',
+        paragraphs: [
+          'Morrowa is a general-purpose productivity app and is not designed or marketed specifically for children. Nova Digital Labs does not knowingly collect children\'s personal information through the App.'
+        ]
+      },
+      {
+        title: '9. Changes to this policy',
+        paragraphs: [
+          'This policy may be updated when Morrowa, its data practices, or applicable requirements change. The effective date and last-updated date will be revised when a new version is published.'
+        ]
+      },
+      {
+        title: '10. Contact',
+        paragraphs: [
+          'Privacy questions or requests can be sent to adminnovadigital@proton.me. Please identify Morrowa and describe your request. Do not include sensitive routine content unless it is necessary for your support request.'
+        ]
+      }
+    ]
+  },
+  {
     slug: 'calyra-notes',
     appName: 'Calyra Notes',
     developerName: 'Nova Digital Labs',
