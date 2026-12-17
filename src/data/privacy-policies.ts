@@ -256,6 +256,98 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
         ]
       }
     ]
+  },
+  {
+    slug: 'nova-numerica',
+    appName: 'Nova Numerica: Math & Logic',
+    developerName: 'Nova Digital Labs',
+    companyWebsite: 'https://novadigital.my.id',
+    contactEmail: 'adminnovadigital@proton.me',
+    effectiveDate: '2026-12-17',
+    lastUpdated: '2026-12-17',
+    country: 'Indonesia',
+    platform: 'Android',
+    packageId: 'com.novadigitallabs.novanumerica',
+    shortDescription:
+      'Nova Numerica is a playful offline math and logic game for practicing reasoning through short interactive challenges.',
+    dataCollectionSummary:
+      'Nova Numerica stores gameplay progress and preferences locally on your device. The current release does not operate an account system, cloud sync, advertising SDK, analytics SDK, crash-reporting service, or developer-operated data server.',
+    features: {
+      localStorage: true,
+      ads: false,
+      analytics: false,
+      crashReporting: false,
+      inAppPurchases: false,
+      subscriptions: false,
+      notifications: false,
+      location: false,
+      camera: false,
+      mediaFiles: false,
+      accountSystem: false,
+      cloudSync: false
+    },
+    sections: [
+      {
+        title: '1. Scope and developer',
+        paragraphs: [
+          'This Privacy Policy applies to Nova Numerica: Math & Logic ("the App") and explains how Nova Digital Labs handles information when you use the App.',
+          'Nova Numerica is designed as an offline game. The core experience is intended to operate on your device without an account or developer-operated cloud storage.'
+        ]
+      },
+      {
+        title: '2. Information stored on your device',
+        paragraphs: [
+          'You may provide a player name and create gameplay data such as quiz progress, scores, stars, XP, streaks, badges, session history, onboarding state, and app preferences.',
+          'This information is stored in the App\'s local application storage and is used to provide gameplay, save progress, display statistics, and remember your preferences.'
+        ]
+      },
+      {
+        title: '3. Information sent to Nova Digital Labs',
+        paragraphs: [
+          'The current release does not automatically send your player name, gameplay progress, scores, device contacts, location, advertising identifier, or browsing history to Nova Digital Labs.',
+          'If you contact support by email, Nova Digital Labs receives the information you choose to include in that message, such as your email address, name, message, and attachments.'
+        ]
+      },
+      {
+        title: '4. External links and sharing',
+        paragraphs: [
+          'When you choose to open a support, privacy policy, terms, or Google Play link, the link is handled by an external browser or the relevant app. When you choose to share the App, Android\'s system share sheet or an installed sharing app handles that action.',
+          'Those external services may process information under their own terms and privacy policies. Nova Digital Labs does not receive the content of those external interactions.'
+        ]
+      },
+      {
+        title: '5. Internet and third-party services',
+        paragraphs: [
+          'Nova Numerica is designed to work offline for gameplay, progress tracking, and preferences.',
+          'The current release does not include advertising SDKs, analytics SDKs, crash-reporting services, account infrastructure, or cloud synchronization. Google Play and the Android operating system may process technical or security information under their own policies.'
+        ]
+      },
+      {
+        title: '6. Retention and deletion',
+        paragraphs: [
+          'Local data remains on your device until you reset progress in the App, clear the App storage, or uninstall Nova Numerica. These actions may permanently remove local progress and settings.',
+          'Because the current release has no developer-operated cloud database, Nova Digital Labs cannot remotely access, recover, modify, or delete your local gameplay data.'
+        ]
+      },
+      {
+        title: '7. Children',
+        paragraphs: [
+          'Nova Numerica is a general-purpose game and is not designed to collect personal information from children. Nova Digital Labs does not knowingly collect children\'s personal information through the App. Parents and guardians should supervise app use and review device privacy and parental-control settings where appropriate.'
+        ]
+      },
+      {
+        title: '8. Changes to this policy',
+        paragraphs: [
+          'This policy may be updated when Nova Numerica, its data practices, or applicable requirements change. The effective date and last-updated date will be revised when a new version is published.'
+        ]
+      },
+      {
+        title: '9. Contact',
+        paragraphs: [
+          'Privacy questions or requests can be sent to adminnovadigital@proton.me. Please identify Nova Numerica and describe your request. Do not include sensitive information unless it is necessary for your support request.'
+        ]
+      }
+    ]
   }
 ];
 
