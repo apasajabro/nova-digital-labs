@@ -1,3 +1,9 @@
+export type PrivacySection = {
+  title: string;
+  paragraphs: string[];
+  bullets?: string[];
+};
+
 export type AppPrivacyPolicy = {
   slug: string;
   appName: string;
@@ -7,6 +13,8 @@ export type AppPrivacyPolicy = {
   effectiveDate: string;
   lastUpdated: string;
   country: string;
+  platform: string;
+  packageId?: string;
   shortDescription: string;
   dataCollectionSummary: string;
   features: {
@@ -23,69 +31,128 @@ export type AppPrivacyPolicy = {
     accountSystem: boolean;
     cloudSync: boolean;
   };
+  sections: PrivacySection[];
 };
 
 export const privacyPolicies: AppPrivacyPolicy[] = [
   {
-    slug: 'general-mobile-app-privacy-policy',
-    appName: 'General Mobile Application Privacy Policy',
-    developerName: 'PT Nova Digital Labs',
+    slug: 'calyra-notes',
+    appName: 'Calyra Notes',
+    developerName: 'Nova Digital Labs',
     companyWebsite: 'https://novadigital.my.id',
     contactEmail: 'adminnovadigital@proton.me',
-    effectiveDate: '2026-06-27',
-    lastUpdated: '2026-06-27',
+    effectiveDate: '2026-12-17',
+    lastUpdated: '2026-12-17',
     country: 'Indonesia',
+    platform: 'Android, iOS, and other supported platforms',
+    packageId: 'com.novadigitallabs.calyra',
     shortDescription:
-      'General privacy policy template for mobile applications published or managed by PT Nova Digital Labs.',
+      'Calyra Notes is a local-first workspace for notes, ideas, audio, sketches, and attachments.',
     dataCollectionSummary:
-      'This policy explains how mobile applications may collect, use, store, and protect user information depending on the features enabled in each application.',
+      'Calyra Notes stores the content you create or select locally on your device. The current release does not operate an account system, cloud note database, advertising SDK, or analytics SDK.',
     features: {
       localStorage: true,
-      ads: true,
-      analytics: true,
-      crashReporting: true,
-      inAppPurchases: true,
-      subscriptions: true,
-      notifications: true,
-      location: false,
-      camera: false,
-      mediaFiles: false,
-      accountSystem: false,
-      cloudSync: false
-    }
-  }
-
-  /*
-  Tambahkan aplikasi baru dengan format seperti ini:
-
-  {
-    slug: 'nama-aplikasi',
-    appName: 'Nama Aplikasi',
-    developerName: 'PT Nova Digital Labs',
-    companyWebsite: 'https://novadigital.my.id',
-    contactEmail: 'adminnovadigital@proton.me',
-    effectiveDate: '2026-06-27',
-    lastUpdated: '2026-06-27',
-    country: 'Indonesia',
-    shortDescription: 'Privacy policy for Nama Aplikasi.',
-    dataCollectionSummary:
-      'This policy explains how Nama Aplikasi handles user data.',
-    features: {
-      localStorage: true,
-      ads: true,
-      analytics: true,
-      crashReporting: true,
-      inAppPurchases: true,
+      ads: false,
+      analytics: false,
+      crashReporting: false,
+      inAppPurchases: false,
       subscriptions: false,
-      notifications: true,
+      notifications: false,
       location: false,
-      camera: false,
-      mediaFiles: false,
+      camera: true,
+      mediaFiles: true,
       accountSystem: false,
       cloudSync: false
-    }
+    },
+    sections: [
+      {
+        title: '1. Scope and developer',
+        paragraphs: [
+          'This Privacy Policy applies to Calyra Notes ("the App") and explains how Nova Digital Labs handles information when you use the App.',
+          'The App is designed as a local-first workspace. Unless you choose an external action such as sharing content or opening a file in another app, the core note experience is intended to operate on your device.'
+        ]
+      },
+      {
+        title: '2. Information stored on your device',
+        paragraphs: [
+          'The App stores information you create or select in its private application storage where supported. This can include note titles and text, creation and update dates, pinned and locked status, categories, tags, sketches, audio recordings, and copies of selected attachments such as images, videos, PDFs, and other files.',
+          'The App also stores preferences such as language, theme, accent color, text size, and contrast. This information is used on the device to provide the features you request.'
+        ]
+      },
+      {
+        title: '3. Information sent to Nova Digital Labs',
+        paragraphs: [
+          'The current release does not automatically send your notes, attachments, contacts, location, advertising identifier, or browsing history to Nova Digital Labs. There is no Calyra Notes account, developer-operated cloud sync, advertising SDK, or analytics SDK in the current release.',
+          'If you contact support by email, Nova Digital Labs receives the information you choose to include in that message, such as your email address, name, message, and attachments.'
+        ]
+      },
+      {
+        title: '4. Camera, microphone, files, and biometric access',
+        paragraphs: [
+          'The App requests or opens device features only when you select the related action. The operating system controls permission prompts and access to these features.'
+        ],
+        bullets: [
+          'Camera access is used when you choose to capture a photo or video for an attachment.',
+          'Microphone access is used when you choose to record audio.',
+          'System media and file pickers are used when you choose an existing attachment.',
+          'Device credentials or biometric authentication are requested when you open or enable a locked note. Biometric matching is handled by the operating system; the App does not receive or store your biometric template.'
+        ]
+      },
+      {
+        title: '5. Sharing and external applications',
+        paragraphs: [
+          'When you use Share, open an attachment in another app, open a website, send an email, or use another external action, the selected content or link may leave the App and be processed by the destination you choose.',
+          'External recipients and platforms process information under their own privacy policies. Review the destination before sharing sensitive content. Copies created outside the App are not controlled by Nova Digital Labs.'
+        ]
+      },
+      {
+        title: '6. Internet and third-party services',
+        paragraphs: [
+          'Core note creation, organization, search, and viewing are designed to work locally. The current Android release does not request the Internet permission and does not upload local notes to a Nova Digital Labs server.',
+          'The operating system, Google Play, Apple, device manufacturers, or an external application you choose may process technical, purchase, security, or diagnostic information independently under their own terms.'
+        ]
+      },
+      {
+        title: '7. Locked notes and security',
+        paragraphs: [
+          'Locked notes use device authentication as an access check. Locked notes are not the same as encrypted notes: note text and attachment files are not encrypted by Calyra Notes itself.',
+          'The App uses private application storage and platform security controls where supported. These measures reduce risk but do not guarantee security. A compromised, rooted, jailbroken, or unlocked device, malicious software, operating-system defects, backups, screenshots made outside protected builds, or external copies may expose content.'
+        ]
+      },
+      {
+        title: '8. Retention and deletion',
+        paragraphs: [
+          'Local data remains until you delete it, clear the App storage, or uninstall the App. Deleting a note or attachment removes its Calyra Notes database record and the private copy associated with it.',
+          'Deleting an attachment from Calyra Notes does not delete the original photo, video, audio, or document selected from another location. Temporary files, caches, backups, storage hardware, and external recipients may prevent immediate or forensic deletion.'
+        ]
+      },
+      {
+        title: '9. Children',
+        paragraphs: [
+          'Calyra Notes is a general-purpose productivity app and is not designed or marketed specifically for children. Nova Digital Labs does not knowingly collect children’s personal information through the App.'
+        ]
+      },
+      {
+        title: '10. Your choices and rights',
+        paragraphs: [
+          'You can create, edit, and delete local content; deny or revoke device permissions; clear the App storage; or uninstall the App. Because the current release has no developer-operated note account or cloud database, Nova Digital Labs cannot remotely access, recover, modify, or delete your local notes.',
+          'For personal information contained in direct support correspondence, you may contact us to request access, correction, or deletion, subject to identity verification and applicable legal exceptions.'
+        ]
+      },
+      {
+        title: '11. Changes to this policy',
+        paragraphs: [
+          'This policy may be updated when the App, its data practices, its service providers, or applicable requirements change. The effective date and last-updated date will be revised when a new version is published.'
+        ]
+      },
+      {
+        title: '12. Contact',
+        paragraphs: [
+          'Privacy questions or requests can be sent to adminnovadigital@proton.me. Please identify Calyra Notes and describe your request. Do not include sensitive note content unless it is necessary for your support request.'
+        ]
+      }
+    ]
   }
-  */
 ];
 
 export function getPrivacyPolicyBySlug(slug: string) {

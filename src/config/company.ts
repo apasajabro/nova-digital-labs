@@ -9,11 +9,11 @@ type PortfolioItem = {
 
 export const company = {
   name: 'Nova Digital Labs',
-  legalName: 'PT Nova Digital Labs',
+  legalName: 'Nova Digital Labs',
   tagline: 'Professional Software, Web, and Digital Solution Studio',
   shortTagline: 'Software • Website • Digital Solution',
   description:
-    'PT Nova Digital Labs is a technology studio focused on building professional websites, business software, and digital solutions that help companies improve their digital presence and operational efficiency.',
+    'Nova Digital Labs is a technology studio focused on building professional websites, business software, and digital solutions that help companies improve their digital presence and operational efficiency.',
   email: 'adminnovadigital@proton.me',
   phone: '',
   whatsapp: '',
@@ -185,6 +185,6 @@ export const appPrivacyPolicies = [
     platform: 'Google Play',
     status: 'Preparation',
     description:
-      'Application privacy policies published by PT Nova Digital Labs will be listed here once available.'
+      'Application privacy policies published by Nova Digital Labs will be listed here once available.'
   }
 ];
