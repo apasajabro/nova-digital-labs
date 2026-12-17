@@ -348,6 +348,103 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
         ]
       }
     ]
+  },
+  {
+    slug: 'herdwise',
+    appName: 'Herdwise',
+    developerName: 'Nova Digital Labs',
+    companyWebsite: 'https://novadigital.my.id',
+    contactEmail: 'adminnovadigital@proton.me',
+    effectiveDate: '2026-12-17',
+    lastUpdated: '2026-12-17',
+    country: 'Indonesia',
+    platform: 'Android',
+    packageId: 'com.novadigitallabs.herdwise',
+    shortDescription:
+      'Herdwise is an offline livestock feeding workspace for herd records, ration planning, targets, formulas, and local routines.',
+    dataCollectionSummary:
+      'Herdwise stores the records and preferences you create locally on your device. The current release has no account system, cloud sync, advertising SDK, analytics SDK, or developer-operated data server.',
+    features: {
+      localStorage: true,
+      ads: false,
+      analytics: false,
+      crashReporting: false,
+      inAppPurchases: false,
+      subscriptions: false,
+      notifications: true,
+      location: false,
+      camera: true,
+      mediaFiles: true,
+      accountSystem: false,
+      cloudSync: false
+    },
+    sections: [
+      {
+        title: '1. Scope and developer',
+        paragraphs: [
+          'This Privacy Policy applies to Herdwise ("the App") and explains how Nova Digital Labs handles information when you use it.',
+          'Herdwise is designed as an offline livestock feeding workspace. The core experience is intended to operate on your device without an account or developer-operated cloud storage.'
+        ]
+      },
+      {
+        title: '2. Information stored on your device',
+        paragraphs: [
+          'You may enter herd names, species, breed, gender, weight, dates, origin, notes, optional photos, target programs, ration plans, blend formulas, feeding routines, and language preferences.',
+          'This information is stored in the App\'s local application storage and is used to provide the features you request.'
+        ]
+      },
+      {
+        title: '3. Camera, photos, files, and notifications',
+        paragraphs: [
+          'Camera or photo access is requested only when you choose to add or change a herd photo. File access is used only when you explicitly import or export a backup.',
+          'Notification permission is requested only when you enable a feeding routine. Notifications are scheduled locally on your device.'
+        ],
+        bullets: [
+          'These permissions are optional.',
+          'Denying a permission only affects the related feature.',
+          'Herdwise does not use notifications for advertising or unsolicited messages.'
+        ]
+      },
+      {
+        title: '4. Information sent to Nova Digital Labs',
+        paragraphs: [
+          'The current release does not automatically send your herd records, photos, formulas, targets, routines, calculations, contacts, location, advertising identifier, or browsing history to Nova Digital Labs.',
+          'If you contact support by email, Nova Digital Labs receives the information you choose to include in that message.'
+        ]
+      },
+      {
+        title: '5. Backups, sharing, and external services',
+        paragraphs: [
+          'When you export a backup, Herdwise creates the file locally and the operating system file picker or share sheet may copy it to a destination you select. The selected destination processes the copy under its own terms and privacy policy.',
+          'The App does not include advertising, analytics, tracking, account infrastructure, or cloud synchronization. Google Play, Android, and external apps may process technical or security information under their own policies.'
+        ]
+      },
+      {
+        title: '6. Retention and deletion',
+        paragraphs: [
+          'Local records remain on your device until you edit or delete them, clear App storage, or uninstall Herdwise. Exported backups remain wherever you save or share them and must be deleted by you.',
+          'Because the current release has no developer-operated cloud database, Nova Digital Labs cannot remotely access, recover, modify, or delete your local records.'
+        ]
+      },
+      {
+        title: '7. Children',
+        paragraphs: [
+          'Herdwise is a general-purpose productivity and planning app and is not designed to collect personal information from children. Nova Digital Labs does not knowingly collect children\'s personal information through the App.'
+        ]
+      },
+      {
+        title: '8. Changes to this policy',
+        paragraphs: [
+          'This policy may be updated when Herdwise, its data practices, or applicable requirements change. The effective date and last-updated date will be revised when a new version is published.'
+        ]
+      },
+      {
+        title: '9. Contact',
+        paragraphs: [
+          'Privacy questions or requests can be sent to adminnovadigital@proton.me. Please identify Herdwise and describe your request. Do not include sensitive herd information unless it is necessary for your support request.'
+        ]
+      }
+    ]
   }
 ];
 
