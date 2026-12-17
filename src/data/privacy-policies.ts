@@ -36,8 +36,8 @@ export type AppPrivacyPolicy = {
 
 export const privacyPolicies: AppPrivacyPolicy[] = [
   {
-    slug: 'morrowa',
-    appName: 'Morrowa',
+    slug: 'rutinara',
+    appName: 'Rutinara',
     developerName: 'Nova Digital Labs',
     companyWebsite: 'https://novadigital.my.id',
     contactEmail: 'adminnovadigital@proton.me',
@@ -45,11 +45,11 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
     lastUpdated: '2026-12-17',
     country: 'Indonesia',
     platform: 'Android',
-    packageId: 'com.novadigitallabs.morrowa',
+    packageId: 'com.novadigitallabs.rutinara',
     shortDescription:
-      'Morrowa is an offline rhythm companion for planning routines, checking in on progress, and reflecting on your day.',
+      'Rutinara is an offline rhythm companion for planning routines, checking in on progress, and reflecting on your day.',
     dataCollectionSummary:
-      'Morrowa stores routine content and preferences locally on your device. The current release does not operate an account system, cloud sync, advertising SDK, analytics SDK, or developer-operated data server.',
+      'Rutinara stores routine content and preferences locally on your device. The current release does not operate an account system, cloud sync, advertising SDK, analytics SDK, or developer-operated data server.',
     features: {
       localStorage: true,
       ads: false,
@@ -68,8 +68,8 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
       {
         title: '1. Scope and developer',
         paragraphs: [
-          'This Privacy Policy applies to Morrowa ("the App") and explains how Nova Digital Labs handles information when you use the App.',
-          'Morrowa is designed as an offline routine companion. The core experience is intended to operate on your device without an account or developer-operated cloud storage.'
+          'This Privacy Policy applies to Rutinara ("the App") and explains how Nova Digital Labs handles information when you use the App.',
+          'Rutinara is designed as an offline routine companion. The core experience is intended to operate on your device without an account or developer-operated cloud storage.'
         ]
       },
       {
@@ -89,52 +89,52 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
       {
         title: '4. Notifications',
         paragraphs: [
-          'If you enable a daily reminder, Morrowa schedules a local notification on your device. Notification permission is controlled by Android, and you can disable the reminder in the App or through Android settings.',
+          'If you enable a daily reminder, Rutinara schedules a local notification on your device. Notification permission is controlled by Android, and you can disable the reminder in the App or through Android settings.',
           'The reminder does not transmit your routine data to Nova Digital Labs.'
         ],
         bullets: [
           'Notifications are optional.',
           'Notification scheduling is performed locally.',
-          'Morrowa does not use notifications for advertising or unsolicited messages.'
+          'Rutinara does not use notifications for advertising or unsolicited messages.'
         ]
       },
       {
         title: '5. Backup and sharing',
         paragraphs: [
-          'When you choose Export Backup, Morrowa creates a JSON backup locally. Android\'s file picker or share sheet may copy that file to a destination you select.',
+          'When you choose Export Backup, Rutinara creates a JSON backup locally. Android\'s file picker or share sheet may copy that file to a destination you select.',
           'The selected destination or recipient processes the copy under its own terms and privacy policy. Nova Digital Labs does not receive or access an exported backup unless you voluntarily send it to us.'
         ]
       },
       {
         title: '6. Internet and third-party services',
         paragraphs: [
-          'Morrowa is designed to work offline for routine creation, editing, completion, insights, reminders, backup, and restoration.',
+          'Rutinara is designed to work offline for routine creation, editing, completion, insights, reminders, backup, and restoration.',
           'The App does not include advertising SDKs, analytics SDKs, crash-reporting services, account infrastructure, or cloud synchronization in the current release. Google Play and the Android operating system may process technical or security information under their own policies.'
         ]
       },
       {
         title: '7. Retention and deletion',
         paragraphs: [
-          'Local data remains on your device until you delete it in the App, clear the App storage, or uninstall Morrowa. Exported backups and copies shared outside the App may remain with the destination you selected.',
+          'Local data remains on your device until you delete it in the App, clear the App storage, or uninstall Rutinara. Exported backups and copies shared outside the App may remain with the destination you selected.',
           'Because the current release has no developer-operated cloud database, Nova Digital Labs cannot remotely access, recover, modify, or delete your local routine data.'
         ]
       },
       {
         title: '8. Children',
         paragraphs: [
-          'Morrowa is a general-purpose productivity app and is not designed or marketed specifically for children. Nova Digital Labs does not knowingly collect children\'s personal information through the App.'
+          'Rutinara is a general-purpose productivity app and is not designed or marketed specifically for children. Nova Digital Labs does not knowingly collect children\'s personal information through the App.'
         ]
       },
       {
         title: '9. Changes to this policy',
         paragraphs: [
-          'This policy may be updated when Morrowa, its data practices, or applicable requirements change. The effective date and last-updated date will be revised when a new version is published.'
+          'This policy may be updated when Rutinara, its data practices, or applicable requirements change. The effective date and last-updated date will be revised when a new version is published.'
         ]
       },
       {
         title: '10. Contact',
         paragraphs: [
-          'Privacy questions or requests can be sent to adminnovadigital@proton.me. Please identify Morrowa and describe your request. Do not include sensitive routine content unless it is necessary for your support request.'
+          'Privacy questions or requests can be sent to adminnovadigital@proton.me. Please identify Rutinara and describe your request. Do not include sensitive routine content unless it is necessary for your support request.'
         ]
       }
     ]
