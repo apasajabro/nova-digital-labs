@@ -351,19 +351,19 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
   },
   {
     slug: 'herdwise',
-    appName: 'Herdwise',
+    appName: 'Herdwise: Feed Planner',
     developerName: 'Nova Digital Labs',
     companyWebsite: 'https://novadigital.my.id',
     contactEmail: 'adminnovadigital@proton.me',
-    effectiveDate: '2026-12-17',
-    lastUpdated: '2026-12-17',
+    effectiveDate: '2026-12-18',
+    lastUpdated: '2026-12-18',
     country: 'Indonesia',
     platform: 'Android',
     packageId: 'com.novadigitallabs.herdwise',
     shortDescription:
-      'Herdwise is an offline livestock feeding workspace for herd records, ration planning, targets, formulas, and local routines.',
+      'Herdwise: Feed Planner is an offline livestock feeding workspace for herd records, ration planning, targets, formulas, and local routines.',
     dataCollectionSummary:
-      'Herdwise stores the records and preferences you create locally on your device. The current release has no account system, cloud sync, advertising SDK, analytics SDK, or developer-operated data server.',
+      'Herdwise: Feed Planner stores the records and preferences you create locally on your device. The current release has no account system, cloud sync, advertising SDK, analytics SDK, or developer-operated data server.',
     features: {
       localStorage: true,
       ads: false,
@@ -382,8 +382,8 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
       {
         title: '1. Scope and developer',
         paragraphs: [
-          'This Privacy Policy applies to Herdwise ("the App") and explains how Nova Digital Labs handles information when you use it.',
-          'Herdwise is designed as an offline livestock feeding workspace. The core experience is intended to operate on your device without an account or developer-operated cloud storage.'
+          'This Privacy Policy applies to Herdwise: Feed Planner ("the App") and explains how Nova Digital Labs handles information when you use it.',
+          'Herdwise: Feed Planner is designed as an offline livestock feeding workspace. The core experience is intended to operate on your device without an account or developer-operated cloud storage.'
         ]
       },
       {
@@ -402,7 +402,7 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
         bullets: [
           'These permissions are optional.',
           'Denying a permission only affects the related feature.',
-          'Herdwise does not use notifications for advertising or unsolicited messages.'
+          'Herdwise: Feed Planner does not use notifications for advertising or unsolicited messages.'
         ]
       },
       {
@@ -415,33 +415,33 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
       {
         title: '5. Backups, sharing, and external services',
         paragraphs: [
-          'When you export a backup, Herdwise creates the file locally and the operating system file picker or share sheet may copy it to a destination you select. The selected destination processes the copy under its own terms and privacy policy.',
+          'When you export a backup, Herdwise: Feed Planner creates the file locally and the operating system file picker or share sheet may copy it to a destination you select. The selected destination processes the copy under its own terms and privacy policy.',
           'The App does not include advertising, analytics, tracking, account infrastructure, or cloud synchronization. Google Play, Android, and external apps may process technical or security information under their own policies.'
         ]
       },
       {
         title: '6. Retention and deletion',
         paragraphs: [
-          'Local records remain on your device until you edit or delete them, clear App storage, or uninstall Herdwise. Exported backups remain wherever you save or share them and must be deleted by you.',
+          'Local records remain on your device until you edit or delete them, clear App storage, or uninstall the App. Exported backups remain wherever you save or share them and must be deleted by you.',
           'Because the current release has no developer-operated cloud database, Nova Digital Labs cannot remotely access, recover, modify, or delete your local records.'
         ]
       },
       {
         title: '7. Children',
         paragraphs: [
-          'Herdwise is a general-purpose productivity and planning app and is not designed to collect personal information from children. Nova Digital Labs does not knowingly collect children\'s personal information through the App.'
+          'Herdwise: Feed Planner is a general-purpose productivity and planning app and is not designed to collect personal information from children. Nova Digital Labs does not knowingly collect children\'s personal information through the App.'
         ]
       },
       {
         title: '8. Changes to this policy',
         paragraphs: [
-          'This policy may be updated when Herdwise, its data practices, or applicable requirements change. The effective date and last-updated date will be revised when a new version is published.'
+          'This policy may be updated when Herdwise: Feed Planner, its data practices, or applicable requirements change. The effective date and last-updated date will be revised when a new version is published.'
         ]
       },
       {
         title: '9. Contact',
         paragraphs: [
-          'Privacy questions or requests can be sent to adminnovadigital@proton.me. Please identify Herdwise and describe your request. Do not include sensitive herd information unless it is necessary for your support request.'
+          'Privacy questions or requests can be sent to adminnovadigital@proton.me. Please identify Herdwise: Feed Planner and describe your request. Do not include sensitive herd information unless it is necessary for your support request.'
         ]
       }
     ]
