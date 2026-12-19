@@ -445,6 +445,110 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
         ]
       }
     ]
+  },
+  {
+    slug: 'trovana',
+    appName: 'Trovana: Asset Inventory',
+    developerName: 'Nova Digital Labs',
+    companyWebsite: 'https://novadigital.my.id',
+    contactEmail: 'adminnovadigital@proton.me',
+    effectiveDate: '2026-12-18',
+    lastUpdated: '2026-12-18',
+    country: 'Indonesia',
+    platform: 'Android',
+    packageId: 'com.novadigitallabs.trovana',
+    shortDescription:
+      'Trovana is an offline-first workspace for cataloging, valuing, and finding personal assets.',
+    dataCollectionSummary:
+      'Trovana stores catalog records, optional photos, and preferences locally on your device. The current release has no account system, cloud sync, advertising SDK, analytics SDK, or developer-operated data server.',
+    features: {
+      localStorage: true,
+      ads: false,
+      analytics: false,
+      crashReporting: false,
+      inAppPurchases: false,
+      subscriptions: false,
+      notifications: false,
+      location: false,
+      camera: true,
+      mediaFiles: true,
+      accountSystem: false,
+      cloudSync: false
+    },
+    sections: [
+      {
+        title: '1. Scope and developer',
+        paragraphs: [
+          'This Privacy Policy applies to Trovana: Asset Inventory ("the App") and explains how Nova Digital Labs handles information when you use the App.',
+          'Trovana is designed as an offline-first asset catalog. The core experience operates on your device without an account or developer-operated cloud storage.'
+        ]
+      },
+      {
+        title: '2. Information stored on your device',
+        paragraphs: [
+          'You may create storage zones, storage units, storage bins, asset names, descriptions, quantities, photos, barcode values, condition notes, tags, purchase details, valuation records, warranty dates, document links, and preferences.',
+          'This information is stored in the App\'s local application storage and is used to provide the features you request.'
+        ]
+      },
+      {
+        title: '3. Camera, photos, and files',
+        paragraphs: [
+          'Camera access is requested only when you choose to take an asset photo or scan a barcode/QR code. Photo and file access is requested only when you choose to select media, import, export, or restore a file.',
+          'These permissions are optional. Denying a permission affects only the related feature; the core catalog can still be used without it.'
+        ],
+        bullets: [
+          'Trovana does not use the camera in the background.',
+          'Selected photos remain in local app storage unless you export or share them.',
+          'A backup or report may contain the records and media you explicitly include.'
+        ]
+      },
+      {
+        title: '4. Information sent to Nova Digital Labs',
+        paragraphs: [
+          'The current release does not automatically send your asset records, photos, contacts, location, advertising identifier, or browsing history to Nova Digital Labs.',
+          'If you contact support by email, Nova Digital Labs receives the information you choose to include in that message, such as your email address, message, and attachments.'
+        ]
+      },
+      {
+        title: '5. Export, backup, sharing, and external links',
+        paragraphs: [
+          'When you choose to export, back up, share, open a document link, or open a support link, Android or an app you select may transfer or display the selected content. The receiving app, website, or service processes that copy under its own terms and privacy policy.',
+          'Trovana does not control copies that you save or share outside the App. Review the destination before sharing reports, backups, photos, or other sensitive asset information.'
+        ]
+      },
+      {
+        title: '6. Internet and third-party services',
+        paragraphs: [
+          'The core catalog, search, valuation history, and local organization features are designed to work offline. If you enter an external image or document URL, your device may contact that destination when you open it or when the App attempts to display the resource.',
+          'The current release does not include advertising SDKs, analytics SDKs, crash-reporting services, account infrastructure, or cloud synchronization. Google Play, Android, external apps, and linked websites may process technical or security information under their own policies.'
+        ]
+      },
+      {
+        title: '7. Retention and deletion',
+        paragraphs: [
+          'Local records remain on your device until you edit or delete them, clear App storage, or uninstall Trovana. Exported reports, backups, and shared copies remain wherever you save or send them and must be deleted from those destinations by you.',
+          'Because the current release has no developer-operated cloud database, Nova Digital Labs cannot remotely access, recover, modify, or delete your local catalog.'
+        ]
+      },
+      {
+        title: '8. Children',
+        paragraphs: [
+          'Trovana is a general-purpose organization app and is not designed to collect personal information from children. Nova Digital Labs does not knowingly collect children\'s personal information through the App.'
+        ]
+      },
+      {
+        title: '9. Changes to this policy',
+        paragraphs: [
+          'This policy may be updated when Trovana, its data practices, or applicable requirements change. The effective date and last-updated date will be revised when a new version is published.'
+        ]
+      },
+      {
+        title: '10. Contact',
+        paragraphs: [
+          'Privacy questions or requests can be sent to adminnovadigital@proton.me. Please identify Trovana: Asset Inventory and describe your request. Do not include sensitive asset information unless it is necessary for your support request.'
+        ]
+      }
+    ]
   }
 ];
 
