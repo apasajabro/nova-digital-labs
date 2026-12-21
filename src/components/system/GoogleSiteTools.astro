@@ -1,5 +1,10 @@
 ---
-const googleSiteVerification = import.meta.env.PUBLIC_GOOGLE_SITE_VERIFICATION;
+// Search Console verification tokens are public by design and must be present
+// in the generated HTML even when the deployment environment does not provide
+// the optional .env file.
+const googleSiteVerification =
+  import.meta.env.PUBLIC_GOOGLE_SITE_VERIFICATION ??
+  'miGqqXZdUHGXHTnSet2mvEvi0V743z3lSgzzT2UXQSs';
 const gaMeasurementId = import.meta.env.PUBLIC_GA_MEASUREMENT_ID;
 
 const cleanGoogleSiteVerification =
